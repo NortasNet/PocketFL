@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized geometric orange fruit/wave emblem -->
+    <path
+        android:fillColor="#FF7A1A"
+        android:pathData="M54,28 C67,28 76,38 76,52 C76,68 65,80 54,82 C43,80 32,68 32,52 C32,38 41,28 54,28 Z" />
+    <path
+        android:fillColor="#3DDC84"
+        android:pathData="M54,28 C55,20 62,16 68,18 C64,25 59,28 54,28 Z" />
+    <!-- Step sequencer bars -->
+    <path
+        android:fillColor="#1B2026"
+        android:pathData="M42,48h6v18h-6z M51,42h6v24h-6z M60,52h6v14h-6z" />
+</vector>
